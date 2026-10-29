@@ -1,0 +1,20 @@
+Package: novarar
+Version: @VERSION@
+Architecture: all
+Maintainer: NovaRAR contributors <maintainers@novarar.invalid>
+Installed-Size: @SIZE@
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0 (>= 4.14), gir1.2-adw-1 (>= 1.5), libarchive13t64 | libarchive13
+Recommends: 7zip
+Suggests: unrar, python3-nautilus
+Section: utils
+Priority: optional
+Homepage: https://github.com/novarar/novarar
+Description: archive manager for the GNOME desktop
+ NovaRAR creates, browses, tests and extracts archives. It reads ZIP, 7-Zip,
+ RAR/RAR5 (including multi-volume sets), TAR with gzip/bzip2/xz/zstd/lz4,
+ ISO, CPIO, CAB and more, and creates ZIP (optionally AES-256 encrypted),
+ 7-Zip and TAR archives.
+ .
+ Encrypted 7-Zip archives are opened with the 7zip package and encrypted RAR
+ archives with the separately packaged unrar tool, when installed. NovaRAR
+ never creates RAR archives.

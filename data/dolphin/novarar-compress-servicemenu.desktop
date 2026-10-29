@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+MimeType=all/all;
+Actions=novarar-compress;
+X-KDE-Submenu=NovaRAR
+
+[Desktop Action novarar-compress]
+Name=Compress with NovaRAR…
+Icon=io.github.novarar.NovaRAR
+Exec=novarar --compress -- %F

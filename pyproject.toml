@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novarar"
+dynamic = ["version"]
+description = "Archive manager for the GNOME desktop"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.11"
+# PyGObject, GTK 4, libadwaita and libarchive come from the distribution.
+dependencies = []
+
+[project.gui-scripts]
+novarar = "novarar.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["novarar*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "novarar.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:gi.*", "ignore::PendingDeprecationWarning"]

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+MimeType=application/zip;application/vnd.rar;application/x-rar;application/x-rar-compressed;application/x-7z-compressed;application/x-tar;application/x-compressed-tar;application/x-bzip-compressed-tar;application/x-xz-compressed-tar;application/x-zstd-compressed-tar;application/x-bzip2-compressed-tar;application/x-lz4-compressed-tar;application/x-lzma-compressed-tar;application/x-zip-compressed;application/gzip;application/x-bzip;application/x-bzip2;application/x-xz;application/zstd;application/x-lz4;application/x-lzma;application/x-cd-image;application/x-cpio;application/x-archive;application/vnd.debian.binary-package;application/vnd.ms-cab-compressed;application/x-lha;application/x-xar;application/java-archive;
+Actions=novarar-extract-here;
+X-KDE-Priority=TopLevel
+X-KDE-Submenu=NovaRAR
+
+[Desktop Action novarar-extract-here]
+Name=Extract Here
+Icon=io.github.novarar.NovaRAR
+Exec=novarar --extract-here -- %F

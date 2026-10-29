@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.novarar.NovaRAR</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>NovaRAR</name>
+  <summary>Create, browse, test and extract archives</summary>
+  <developer id="io.github.novarar">
+    <name>NovaRAR contributors</name>
+  </developer>
+  <description>
+    <p>
+      NovaRAR is an archive manager for the Linux desktop. Open an archive to
+      browse its folders, see original and packed sizes, and extract just the
+      files you need or everything at once.
+    </p>
+    <ul>
+      <li>Reads ZIP, 7-Zip, RAR and RAR 5 (including multi-volume sets), TAR with gzip, bzip2, xz, zstd or lz4, ISO images, CPIO, CAB and more</li>
+      <li>Creates ZIP (optionally AES-256 encrypted), 7-Zip, TAR and compressed TAR archives</li>
+      <li>Adds and deletes files in ZIP, 7-Zip and TAR archives</li>
+      <li>Tests archive integrity and reports damaged files</li>
+      <li>Protects against archives that try to write outside the chosen folder</li>
+      <li>Drag and drop, recent archives, keyboard shortcuts, light and dark styles</li>
+    </ul>
+    <p>
+      RAR archives are read, not created. Encrypted RAR archives are opened with
+      the separately installed unrar tool when it is available.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.novarar.NovaRAR.desktop</launchable>
+  <url type="homepage">https://github.com/novarar/novarar</url>
+  <url type="bugtracker">https://github.com/novarar/novarar/issues</url>
+  <categories>
+    <category>Utility</category>
+    <category>Archiving</category>
+  </categories>
+  <keywords>
+    <keyword>archive</keyword>
+    <keyword>zip</keyword>
+    <keyword>rar</keyword>
+    <keyword>extract</keyword>
+    <keyword>compress</keyword>
+  </keywords>
+  <provides>
+    <binary>novarar</binary>
+    <mediatype>application/zip</mediatype>
+    <mediatype>application/vnd.rar</mediatype>
+    <mediatype>application/x-rar</mediatype>
+    <mediatype>application/x-rar-compressed</mediatype>
+    <mediatype>application/x-7z-compressed</mediatype>
+    <mediatype>application/x-tar</mediatype>
+    <mediatype>application/x-compressed-tar</mediatype>
+    <mediatype>application/x-bzip-compressed-tar</mediatype>
+    <mediatype>application/x-xz-compressed-tar</mediatype>
+    <mediatype>application/x-zstd-compressed-tar</mediatype>
+    <mediatype>application/x-bzip2-compressed-tar</mediatype>
+    <mediatype>application/x-lz4-compressed-tar</mediatype>
+    <mediatype>application/x-lzma-compressed-tar</mediatype>
+    <mediatype>application/x-zip-compressed</mediatype>
+    <mediatype>application/gzip</mediatype>
+    <mediatype>application/x-bzip</mediatype>
+    <mediatype>application/x-bzip2</mediatype>
+    <mediatype>application/x-xz</mediatype>
+    <mediatype>application/zstd</mediatype>
+    <mediatype>application/x-lz4</mediatype>
+    <mediatype>application/x-lzma</mediatype>
+    <mediatype>application/x-cd-image</mediatype>
+    <mediatype>application/x-cpio</mediatype>
+    <mediatype>application/x-archive</mediatype>
+    <mediatype>application/vnd.debian.binary-package</mediatype>
+    <mediatype>application/vnd.ms-cab-compressed</mediatype>
+    <mediatype>application/x-lha</mediatype>
+    <mediatype>application/x-xar</mediatype>
+    <mediatype>application/java-archive</mediatype>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <content_rating type="oars-1.1"/>
+  <branding>
+    <color type="primary" scheme_preference="light">#b8b0f2</color>
+    <color type="primary" scheme_preference="dark">#2a1d72</color>
+  </branding>
+  <releases>
+    <release version="0.1.0" date="2026-10-29">
+      <description>
+        <p>First release: browsing, extraction, creation, integrity tests and RAR reading.</p>
+      </description>
+    </release>
+  </releases>
+</component>
