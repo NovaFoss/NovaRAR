@@ -5,8 +5,6 @@ libadwaita on top of [libarchive](https://libarchive.org). It opens, browses, te
 and extracts many archive formats (RAR included), and it creates ZIP, 7-Zip and TAR
 archives
 
-NovaRAR is an independent project. It is not affiliated with RARLAB or WinRAR and
-contains none of their code, assets or algorithms.
 
 ## Features
 
